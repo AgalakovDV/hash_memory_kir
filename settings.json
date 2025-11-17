@@ -1,0 +1,21 @@
+{
+  "terminal.integrated.profiles.windows": {
+  "MSYS2 UCRT64": {
+    "path": "C:\\msys64\\msys2_shell.cmd",
+    "args": ["-defterm", "-no-start", "-ucrt64"],
+    "env": {
+      "MSYSTEM": "UCRT64"
+    }
+  }
+},
+"terminal.integrated.defaultProfile.windows": "MSYS2 UCRT64"
+  
+  
+//  "terminal.integrated.profiles.windows": {
+//    "MSYS2 UCRT64": {
+//      "path": "C:\\msys64\\usr\\bin\\bash.exe",
+//      "args": ["-l", "-i"]
+//    }
+//  },
+//  "terminal.integrated.defaultProfile.windows": "MSYS2 UCRT64"
+}
